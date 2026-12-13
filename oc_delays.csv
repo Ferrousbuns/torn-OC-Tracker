@@ -113,3 +113,5 @@ OC ID,Expected Ready Time (Timestamp),Expected Ready Time (UTC),Executed Time (T
 2544697,1796478435,2026-12-05 13:47:15 TCT,1796483470,2026-12-05 15:11:10 TCT,"ElvioLatore [4423149] (Missing Item (Okay, Req: RF Detector ❌))"
 2564541,1796771801,2026-12-08 23:16:41 TCT,1796803987,2026-12-09 08:13:07 TCT,"Aurafat [3196099] (Missing Item (Okay, Req: Cattle Prod ❌))"
 2580678,1797025322,2026-12-11 21:42:02 TCT,1797025389,2026-12-11 21:43:09 TCT,Unknown (Missing Data)
+2583589,1797110708,2026-12-12 21:25:08 TCT,1797110770,2026-12-12 21:26:10 TCT,Unknown (Missing Data)
+2574137,1797119914,2026-12-12 23:58:34 TCT,1797121511,2026-12-13 00:25:11 TCT,"CaptainAction [4607345] (Traveling (Traveling from Canada to Torn, Req: Jemmy ✅)); VON-DOOM [4352045] (Traveling (Traveling from Torn to Switzerland))"
